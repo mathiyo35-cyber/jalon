@@ -1,0 +1,14 @@
+{
+  "client_id": "https://mathiyo35-cyber.github.io/jalon/connexion.json",
+  "client_name": "Jalon",
+  "client_uri": "https://mathiyo35-cyber.github.io/jalon/",
+  "redirect_uris": [
+    "http://127.0.0.1:47821/retour",
+    "http://127.0.0.1:47822/retour",
+    "http://127.0.0.1:47823/retour"
+  ],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "scope": "openid email offline_access",
+  "token_endpoint_auth_method": "none"
+}
